@@ -1,3 +1,3 @@
 # iqraademo
-this is my git repository.
+This is my first git Repository.
 Author - Iqraa Khan
